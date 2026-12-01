@@ -1,0 +1,39 @@
+name: bus-logger
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # tries every hour; the concurrency group keeps exactly one run going
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["mtd_logger.py", ".github/workflows/logger.yml"]
+
+concurrency:
+  group: bus-logger
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      TZ: America/Chicago
+      MTD_API_KEY: ${{ secrets.MTD_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Log bus data for ~5h40m
+        run: python mtd_logger.py --minutes 340 --tag "$(date +%H%M)_${{ github.run_id }}"
+      - name: Save data to the repo
+        if: always()
+        run: |
+          git config user.name "bus-logger"
+          git config user.email "bus-logger@users.noreply.github.com"
+          git add data stops_used.json logger_status.txt || true
+          git commit -m "bus data $(date '+%Y-%m-%d %H:%M')" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 10; done
