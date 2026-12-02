@@ -1,0 +1,37 @@
+[
+  {
+    "query": "Illini Union",
+    "stop_id": "IU",
+    "stop_name": "Illini Union"
+  },
+  {
+    "query": "Transit Plaza",
+    "stop_id": "PLAZA",
+    "stop_name": "Transit Plaza"
+  },
+  {
+    "query": "Krannert Center",
+    "stop_id": "KRANNERT",
+    "stop_name": "Krannert Center"
+  },
+  {
+    "query": "Wright Chalmers",
+    "stop_id": "WRTCHAL",
+    "stop_name": "Wright and Chalmers"
+  },
+  {
+    "query": "Goodwin Main",
+    "stop_id": "GWNMN",
+    "stop_name": "Goodwin and Main"
+  },
+  {
+    "query": "PAR",
+    "stop_id": "PAPAR",
+    "stop_name": "Pennsylvania at PAR"
+  },
+  {
+    "query": "Lincoln Square",
+    "stop_id": "LSE",
+    "stop_name": "Lincoln Square"
+  }
+]
