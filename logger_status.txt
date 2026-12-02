@@ -89,3 +89,44 @@
 [2026-12-02 01:07:41] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
 [2026-12-02 01:07:57] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
 [2026-12-02 01:17:02] run finished after 340 minutes
+[2026-12-02 01:17:20] logger started: 7 stops, vehicles every 30s, departures every 60s
+[2026-12-02 01:17:20] saved GTFS schedule (2670 KB)
+[2026-12-02 01:17:43] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-02 01:27:20] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-02 01:32:40] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-02 01:37:21] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-02 01:47:40] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-02 01:47:50] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-02 01:57:51] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 02:07:52] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 02:17:53] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 02:27:54] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 02:36:06] departures IU failed: The read operation timed out
+[2026-12-02 02:37:55] ok - last 10 min: {'vehicles': 19, 'departures': 69, 'weather': 1, 'errors': 1}
+[2026-12-02 02:47:52] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-02 02:48:02] ok - last 10 min: {'vehicles': 18, 'departures': 63, 'weather': 0, 'errors': 1}
+[2026-12-02 02:58:02] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 03:08:03] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 03:18:04] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 03:28:05] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 03:38:05] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 03:48:05] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 03:58:06] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 04:08:07] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 04:18:08] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 04:28:08] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 04:38:09] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 04:48:10] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 1, 'errors': 0}
+[2026-12-02 04:58:10] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 05:08:10] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 05:18:11] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 05:28:11] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 05:38:12] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 05:48:12] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 05:58:13] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 06:08:14] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 06:18:14] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 06:28:15] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-02 06:38:17] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-02 06:48:18] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 1, 'errors': 0}
+[2026-12-02 06:57:19] run finished after 340 minutes
