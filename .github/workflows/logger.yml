@@ -14,6 +14,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   log:
@@ -28,7 +29,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Log bus data for ~5h40m
-        run: python mtd_logger.py --minutes 340 --tag "$(date +%H%M)_${{ github.run_id }}"
+        run: |
+          if [ "$(date +%Y%m%d)" -ge 20261211 ]; then echo "collection period is over"; exit 0; fi
+          python mtd_logger.py --minutes 340 --tag "$(date +%H%M)_${{ github.run_id }}"
       - name: Save data to the repo
         if: always()
         run: |
@@ -37,3 +40,9 @@ jobs:
           git add data stops_used.json logger_status.txt || true
           git commit -m "bus data $(date '+%Y-%m-%d %H:%M')" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 10; done
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date +%Y%m%d)" -lt 20261210 ]; then gh workflow run logger.yml --ref main; fi
