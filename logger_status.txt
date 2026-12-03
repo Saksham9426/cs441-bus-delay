@@ -325,3 +325,39 @@
 [2026-12-03 11:09:22] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
 [2026-12-03 11:09:44] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
 [2026-12-03 11:18:46] run finished after 340 minutes
+[2026-12-03 11:19:04] logger started: 7 stops, vehicles every 30s, departures every 60s
+[2026-12-03 11:29:04] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 11:39:05] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 11:49:05] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 11:59:05] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 12:09:06] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 12:19:07] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 12:29:08] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 12:39:08] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 12:49:09] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 12:59:09] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 13:09:10] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 13:19:10] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 13:29:11] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 0, 'errors': 0}
+[2026-12-03 13:39:11] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 13:49:12] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 13:59:12] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 14:09:13] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 14:19:13] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 14:24:35] request failed (will retry): HTTP Error 500: Internal server error
+[2026-12-03 14:29:14] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-03 14:39:14] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 14:49:15] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 14:59:16] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 15:09:16] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 15:19:17] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 15:29:17] ok - last 10 min: {'vehicles': 19, 'departures': 63, 'weather': 0, 'errors': 0}
+[2026-12-03 15:39:18] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 15:49:19] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 15:59:19] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 16:09:19] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 16:19:20] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 16:29:21] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 16:39:21] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 16:49:22] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 16:59:04] run finished after 340 minutes
