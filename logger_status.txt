@@ -235,3 +235,51 @@
 [2026-12-02 23:38:28] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
 [2026-12-02 23:48:28] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
 [2026-12-02 23:58:09] run finished after 340 minutes
+[2026-12-02 23:58:29] logger started: 7 stops, vehicles every 30s, departures every 60s
+[2026-12-02 23:58:51] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-03 00:08:29] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-03 00:18:17] request failed (will retry): HTTP Error 500: Internal server error
+[2026-12-03 00:18:29] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 1}
+[2026-12-03 00:28:50] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-03 00:29:00] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-03 00:39:00] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 00:49:00] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 00:59:01] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 01:09:02] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 01:19:02] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 01:29:03] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 01:39:03] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 01:49:04] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 01:58:54] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-03 01:59:04] ok - last 10 min: {'vehicles': 18, 'departures': 63, 'weather': 0, 'errors': 1}
+[2026-12-03 02:09:05] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 02:19:06] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 02:28:56] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-03 02:29:08] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-03 02:36:30] departures PLAZA failed: <urlopen error [Errno 104] Connection reset by peer>
+[2026-12-03 02:36:30] departures KRANNERT failed: <urlopen error [Errno 104] Connection reset by peer>
+[2026-12-03 02:36:31] departures WRTCHAL failed: <urlopen error [Errno 104] Connection reset by peer>
+[2026-12-03 02:36:31] departures GWNMN failed: <urlopen error [Errno 104] Connection reset by peer>
+[2026-12-03 02:36:31] departures PAPAR failed: <urlopen error [Errno 104] Connection reset by peer>
+[2026-12-03 02:39:08] ok - last 10 min: {'vehicles': 18, 'departures': 65, 'weather': 0, 'errors': 5}
+[2026-12-03 02:49:08] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 02:59:09] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 03:09:09] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 03:19:09] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 03:29:01] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-03 03:29:11] ok - last 10 min: {'vehicles': 19, 'departures': 63, 'weather': 0, 'errors': 1}
+[2026-12-03 03:39:11] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 03:49:12] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 03:59:12] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 04:09:13] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 04:19:14] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 04:29:04] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-03 04:29:14] ok - last 10 min: {'vehicles': 18, 'departures': 63, 'weather': 0, 'errors': 1}
+[2026-12-03 04:39:15] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 04:49:15] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 04:59:16] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 05:09:16] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 05:19:17] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 05:29:06] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-03 05:29:19] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-03 05:38:29] run finished after 340 minutes
