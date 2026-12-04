@@ -396,3 +396,42 @@
 [2026-12-03 22:19:36] ok - last 10 min: {'vehicles': 19, 'departures': 63, 'weather': 1, 'errors': 0}
 [2026-12-03 22:29:36] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
 [2026-12-03 22:39:22] run finished after 340 minutes
+[2026-12-03 22:39:43] logger started: 7 stops, vehicles every 30s, departures every 60s
+[2026-12-03 22:49:43] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 22:59:44] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 23:09:44] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 23:19:45] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 23:29:45] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 23:39:46] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-03 23:49:46] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-03 23:59:47] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 00:06:49] request failed (will retry): <urlopen error timed out>
+[2026-12-04 00:09:47] ok - last 10 min: {'vehicles': 19, 'departures': 63, 'weather': 1, 'errors': 1}
+[2026-12-04 00:19:48] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-04 00:25:06] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-04 00:29:48] ok - last 10 min: {'vehicles': 18, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-04 00:39:49] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 00:49:49] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-04 00:59:50] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 01:04:53] request failed (will retry): HTTP Error 500: Internal server error
+[2026-12-04 01:09:50] ok - last 10 min: {'vehicles': 18, 'departures': 70, 'weather': 1, 'errors': 1}
+[2026-12-04 01:19:51] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 0, 'errors': 0}
+[2026-12-04 01:29:51] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 01:39:52] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 01:49:52] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-04 01:59:53] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 02:09:54] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 02:19:55] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-04 02:29:55] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 02:39:56] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 02:49:57] ok - last 10 min: {'vehicles': 19, 'departures': 63, 'weather': 0, 'errors': 0}
+[2026-12-04 02:55:11] request failed (will retry): <urlopen error _ssl.c:994: The handshake operation timed out>
+[2026-12-04 02:59:57] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-04 03:09:58] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 03:19:58] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-04 03:29:59] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 03:39:59] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 03:50:00] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-04 04:00:01] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 1, 'errors': 0}
+[2026-12-04 04:10:01] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-04 04:19:43] run finished after 340 minutes
