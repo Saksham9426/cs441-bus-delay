@@ -864,3 +864,63 @@
 [2026-12-07 05:45:23] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
 [2026-12-07 05:55:24] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
 [2026-12-07 06:05:01] run finished after 340 minutes
+[2026-12-07 06:05:26] logger started: 7 stops, vehicles every 30s, departures every 60s
+[2026-12-07 06:05:28] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 06:15:27] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 06:20:27] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 06:25:28] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 06:35:28] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 06:35:38] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 06:45:38] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 06:50:28] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 06:55:38] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 07:05:28] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 07:05:39] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 07:15:40] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 07:20:28] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 07:22:36] departures KRANNERT failed: <urlopen error timed out>
+[2026-12-07 07:25:41] ok - last 10 min: {'vehicles': 20, 'departures': 69, 'weather': 0, 'errors': 2}
+[2026-12-07 07:30:04] request failed (will retry): <urlopen error timed out>
+[2026-12-07 07:35:29] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 07:35:41] ok - last 10 min: {'vehicles': 18, 'departures': 70, 'weather': 0, 'errors': 2}
+[2026-12-07 07:45:42] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 07:50:30] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 07:55:44] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 08:05:30] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 08:05:44] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 0, 'errors': 1}
+[2026-12-07 08:15:45] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 08:20:31] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 08:25:46] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 08:35:32] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 08:35:46] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 08:45:47] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 08:50:33] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 08:55:47] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 09:05:33] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 09:05:47] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 09:15:48] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 09:20:34] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 09:25:48] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 09:35:35] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 09:35:49] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 09:45:49] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 09:50:35] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 09:55:50] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 10:05:35] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 10:05:51] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 0, 'errors': 1}
+[2026-12-07 10:15:52] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 10:20:36] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 10:25:53] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 10:35:37] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 10:35:53] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 10:45:53] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 10:50:37] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 10:55:54] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 11:05:38] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 11:05:55] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 11:15:56] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-07 11:20:38] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 11:25:56] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 11:35:40] request failed (will retry): HTTP Error 429: Too Many Requests
+[2026-12-07 11:35:57] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 1}
+[2026-12-07 11:45:26] run finished after 340 minutes
