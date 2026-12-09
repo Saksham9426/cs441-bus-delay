@@ -1176,3 +1176,38 @@
 [2026-12-09 11:13:05] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
 [2026-12-09 11:23:06] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
 [2026-12-09 11:32:50] run finished after 340 minutes
+[2026-12-09 11:33:19] logger started: 7 stops, vehicles every 30s, departures every 60s
+[2026-12-09 11:43:19] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 11:53:19] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 12:03:20] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 12:13:21] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 12:23:22] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 12:33:22] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 12:43:23] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 12:53:23] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 13:03:24] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 13:13:25] ok - last 10 min: {'vehicles': 19, 'departures': 63, 'weather': 1, 'errors': 0}
+[2026-12-09 13:23:25] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 13:33:26] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 13:43:26] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 13:53:26] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 14:03:27] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 14:13:27] ok - last 10 min: {'vehicles': 20, 'departures': 63, 'weather': 1, 'errors': 0}
+[2026-12-09 14:23:27] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 14:33:28] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 14:43:28] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 14:53:29] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 15:03:30] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 15:13:30] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 15:23:31] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 15:33:34] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 15:43:36] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 15:53:39] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 16:03:40] ok - last 10 min: {'vehicles': 19, 'departures': 63, 'weather': 1, 'errors': 0}
+[2026-12-09 16:13:41] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 16:23:41] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 16:33:42] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 16:43:43] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 0, 'errors': 0}
+[2026-12-09 16:53:44] ok - last 10 min: {'vehicles': 20, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 17:03:44] ok - last 10 min: {'vehicles': 19, 'departures': 70, 'weather': 1, 'errors': 0}
+[2026-12-09 17:13:19] run finished after 340 minutes
