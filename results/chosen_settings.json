@@ -1,0 +1,18 @@
+{
+ "params": {
+  "learning_rate": 0.03,
+  "num_leaves": 31,
+  "min_data_in_leaf": 20,
+  "feature_fraction": 0.8,
+  "bagging_fraction": 0.8,
+  "bagging_freq": 1,
+  "lambda_l2": 1.0
+ },
+ "rounds_final": {
+  "LightGBM (all features)": 1662,
+  "  without MTD estimate": 1203,
+  "  without earlier-bus delays": 1111,
+  "  without bus location": 982,
+  "  without weather": 493
+ }
+}

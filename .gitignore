@@ -1,3 +1,5 @@
 key.txt
 __pycache__/
 all_stops.json.gz
+pipeline/tables/
+gtfs/

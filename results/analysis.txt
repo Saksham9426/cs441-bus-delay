@@ -1,0 +1,50 @@
+MAE by horizon (min)
+         Timetable  MTD estimate  Lookup  Linear reg.  LightGBM
+horizon                                                        
+15           3.201         2.380   2.058        1.888     1.657
+30           3.201         3.001   2.058        2.108     1.887
+45           3.201         3.078   2.058        2.131     1.924
+
+MAE by MTD tracking status
+                           Timetable  MTD estimate  Lookup  Linear reg.  LightGBM      n
+live                                                                                    
+MTD showing schedule only      3.027         3.089   1.981        2.182     1.940    434
+MTD tracking the bus           3.207         2.811   2.060        2.038     1.819  13306
+
+Paired cluster bootstrap
+LightGBM vs MTD estimate: MAE gain 0.997 min, 95% CI [0.882, 1.106], one-sided p = 0.0005 (148 block-day clusters)
+LightGBM vs Linear reg.: MAE gain 0.220 min, 95% CI [0.169, 0.271], one-sided p = 0.0005 (148 block-day clusters)
+LightGBM vs Lookup: MAE gain 0.235 min, 95% CI [0.182, 0.290], one-sided p = 0.0005 (148 block-day clusters)
+LightGBM vs Timetable: MAE gain 1.379 min, 95% CI [1.227, 1.527], one-sided p = 0.0005 (148 block-day clusters)
+
+Planning rule: arrive at the predicted time
+                   missed bus (%)  avg wait at stop (min)
+LightGBM median            12.103                   1.122
+LightGBM 10th pct           0.670                   2.642
+MTD estimate                6.223                   2.434
+Timetable                   1.397                   3.075
+
+80% range coverage by horizon (%)
+horizon
+15    72.0
+30    71.9
+45    73.0
+
+By route (n >= 300)
+                  n  mean delay  MTD MAE  LightGBM MAE
+route_short                                           
+22           3678.0        3.13     2.90          1.79
+220          2052.0        2.83     2.73          1.80
+13           1182.0        3.95     3.81          1.60
+5            1128.0        2.94     2.82          2.26
+10            717.0        4.02     4.04          2.42
+24            540.0        2.30     2.17          1.40
+12            492.0        2.55     2.38          1.92
+50            474.0        2.54     3.09          2.06
+130           465.0        3.31     2.69          1.66
+2             444.0        2.75     2.80          1.59
+1             396.0        2.18     1.98          1.54
+17            375.0        1.88     2.39          1.92
+7             309.0        2.25     1.98          1.54
+
+Errors over 6 min: 462 of 13740 (3.4%), mean actual delay of those 11.3 min, share where MTD was tracking 95%
